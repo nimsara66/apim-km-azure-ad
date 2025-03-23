@@ -19,7 +19,7 @@
 
   <groupId>org.wso2.km.ext.azure</groupId>
   <artifactId>client</artifactId>
-  <version>1.0.11</version>
+  <version>1.0.11.1-SNAPSHOT</version>
 
   <packaging>pom</packaging>
 
@@ -50,7 +50,7 @@
     <carbon.p2.plugin.version>1.5.3</carbon.p2.plugin.version>
     <feign.version>13.2.1</feign.version>
     <mockito.version>4.7.0</mockito.version>
-  </properties>
+  <project.scm.id>wso2-scm-server</project.scm.id></properties>
 
   <modules>
     <module>components/azure.key.manager</module>
